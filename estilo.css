@@ -1,0 +1,158 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color:white;
+}
+
+header {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background-color: #5C5043
+}
+.rod{
+ display: flex;
+    justify-content:flex-start;
+    align-items: center;
+    padding: 20px;
+    position: fixed;
+    gap: 50px;
+    top: 0;
+    width: 100%;
+
+}
+.rodri{
+
+display: flex;
+justify-content: flex-end;
+width: 200px;
+
+
+}
+
+header .logo img {
+    width: 150px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin: 10 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+}
+
+
+main {
+    padding: 0px;
+    background-color: #fff;
+}
+
+
+.produtos {
+  padding: 20px;
+        background-color: #B09F8F
+}
+
+.grid-container {
+    display: flex;
+    gap: 20px;
+    background-color: #B09F8F
+}
+
+.produto {
+    background-color: #fff;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color:#6a645e
+}
+
+.produto img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+    background-color: black;
+}
+.historia {
+    background-color: #867a6c;
+    overflow: auto;
+    
+}
+.imagens{
+width: 250px;
+margin-left: 20px;
+float: right;
+margin-left: 20px;
+max-width: 250px;
+    }
+
+.mapa{
+width: 80%;
+border-radius: 8px;
+margin-left: 350px;
+
+
+}
+
+button {
+    padding: 10px;
+    background-color: burlywood;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color:burlywood;
+}
+
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+}
+.mapa{
+
+      display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+    justify-content: center;
+}
+
+
+footer section {
+    width: 30%;
+}
+
+footer .redes-sociais a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+footer .redes-sociais a:hover {
+    text-decoration: underline;
+}
